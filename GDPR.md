@@ -1,0 +1,2 @@
+GDPR info for InfoCollect
+
